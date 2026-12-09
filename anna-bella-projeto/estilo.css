@@ -1,0 +1,40 @@
+body {
+background: #d2d2c1 url(img/fundo.png);
+font-family: Arial, Helvetica, sans-serif;
+}
+
+#menu {
+background: #BDBDAB;
+padding: 20px;
+}
+
+#conteudo {
+background-color: #E5E4D4;
+padding: 10px;
+}
+
+#principal {
+width: 900px;
+}
+
+a {
+color: #666965;
+text-decoration: none;
+font-weight: bold;
+text-transform: uppercase;
+}
+
+h1 {
+color:#828271;
+font-size: 1.5em;
+}
+
+p {
+color: black;
+font-size: 18px;
+}
+
+
+#footer {
+text-align: center;
+}
