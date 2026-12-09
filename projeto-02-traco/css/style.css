@@ -1,0 +1,217 @@
+/* =========================================
+01. CONFIGURAÇÕES GLOBAIS
+========================================= */
+
+*,
+*::before,
+*::after {
+box-sizing: border-box;
+}
+
+body {
+    background-color: #F4F6F2;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #26332E;
+    line-height: 1.5;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* =========================================
+02. CABEÇALHO
+========================================= */
+
+.cabecalho {
+    background-color: #243D35;
+    text-align: center;
+    color: #FFFFFF;
+    padding: 3rem 1rem;
+}
+
+.rotulo {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.35rem;
+    margin: 0;
+    padding: 0;
+}
+
+.cabecalho > h1 {
+    font-size: 4.75rem;
+    margin: 0;
+    padding: 0;
+
+}
+
+
+.slogan {
+    font-size: 1.25rem;
+    margin: 0;
+    padding: 0;
+    font-style: oblique;
+}
+
+
+/* =========================================
+03. NAVEGAÇÃO
+========================================= */
+
+.navegacao a {
+    padding: 0.5rem 0.95rem;
+    margin-top: 1rem;
+    margin-bottom: 0;
+    display: inline-block;
+    font-size: 1.25rem;
+    color: #F5F1E8;
+    text-decoration: none;
+}
+
+
+/* =========================================
+04. INTRODUÇÃO
+========================================= */
+
+.conteudo {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 3rem 1rem; 
+}
+
+#titulo-catalogo {
+    font-size: 2.75rem;
+    font-weight: 700;
+    margin: 0 0 0.9rem;
+}
+
+#titulo-catalogo::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 5px;
+    background-color: #243D35;
+    margin: 0;
+}
+
+.introducao {
+    font-size: 1.25rem;
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================================
+05. CONTEÚDO PRINCIPAL 
+========================================= */
+
+.produto {
+    background-color: #FFFFFF;
+    margin: 2rem 0 0 0;
+    padding: 2rem 1rem;
+    border: 3px solid #D3DDD5;
+    border-radius: 12px;
+}
+
+.destaque {
+    border-left: 6px solid #35634F;
+}
+
+.etiqueta {
+    background-color: #E4EFE6;
+    padding: 0.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #35634F;
+}
+
+#produto-01 {
+    font-size: 1.75rem;
+    padding: 0.5rem 0 0 0;
+    margin: 0;
+}
+
+.descricao {
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin: 0;
+    padding: 0;
+}
+
+.linha-preco {
+    margin-top: 1rem;
+    padding: 0;
+    margin: 0;
+}
+
+.preco-antigo {
+    font-size: 1.25rem;
+    font-weight: 400;
+    padding-right: 1.25rem;
+    margin: 0;
+}
+
+.preco {
+    color: #35634F;
+    font-size: 2.25rem;
+    font-weight: 700;
+}
+
+.disponibilidade {
+    color: #35634F;
+    margin: 0;
+    padding: 0;
+}
+
+.link-produto {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #35634F;
+    color: #FFFFFF;
+    margin-top: 1rem;
+    padding: 0.5rem;
+    border-radius: 5px;
+    font-weight: 400;
+}
+
+#produto-02 {
+    font-size: 1.75rem;
+    padding: 0.5rem 0 0 0;
+    margin: 0;
+}
+
+#produto-03 {
+    font-size: 1.75rem;
+    padding: 0.5rem 0 0 0;
+    margin: 0;
+}
+
+.disponibilidade.indisponivel {
+    font-weight: 600;
+    color: #983E36;
+}
+
+/* =========================================
+07. RODAPÉ
+========================================= */
+
+.rodape {
+    background-color: #243D35;
+    text-align: center;
+    color: #D3DDD5;
+    margin: 0;
+    padding: 1rem;
+    line-height: 1;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.rodape a {
+    text-decoration: none;
+    color: #D3DDD5;
+    font-size: 1.1rem;
+    font-weight: 700;
+    
+}

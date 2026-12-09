@@ -1,0 +1,234 @@
+/* =========================================
+   01. CONFIGURAÇÕES GLOBAIS
+========================================= */
+
+/* Padroniza o cálculo das dimensões
+   dos elementos e pseudoelementos. */
+
+*,
+*::before,
+*::after {
+box-sizing: border-box;
+}
+
+body {
+    /* Remove a margem padrão do navegador. */
+    margin: 0;
+
+    /* Define a aparência geral da página. */
+    background-color: #F4F2EC;
+    color: #292720;
+
+    /* Define a família tipográfica global. */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Estabelece uma altura de linha proporcional. */
+    line-height: 1.6;
+}
+/* =========================================
+   02. ESTRUTURA DA PÁGINA
+========================================= */
+
+#conteudo {
+    /* Margens verticais e horizontais. */
+    margin: 3rem auto;
+
+    /* Protege as laterais em telas pequenas. */
+    padding: 0 1rem;
+
+    /* Centraliza os conteúdos inline. */
+    text-align: center;
+}
+
+.rotulo {
+    margin: 0 0 3rem;
+
+    font-size: 0.75rem;
+    font-weight: 700;
+
+    /* Aumenta discretamente o espaço entre letras. */
+    letter-spacing: 0.08em;
+
+    color: #52635A;
+}
+/* =========================================
+   03. CARTÃO DE PERFIL
+========================================= */
+
+.cartao {
+    /* Limita a largura máxima da caixa. */
+    max-width: 360px;
+
+    /* Centraliza horizontalmente a caixa. */
+    margin: 0 auto;
+
+    /* Espaçamento interno em todos os lados. */
+    padding: 1.5rem;
+
+    background-color: #FFFFFF;
+
+    /* Borda estrutural. */
+    border: 1px solid #D8DDD5;
+
+    /* Arredondamento dos cantos. */
+    border-radius: 12px;
+}
+/* =========================================
+   04. AVATAR
+========================================= */
+
+.avatar {
+    /* Dimensões iguais para formar um círculo. */
+    width: 80px;
+    height: 80px;
+
+    /* Centraliza o avatar dentro do cartão. */
+    margin: 0 auto;
+
+    border: 1px solid #D8DDD5;
+
+    /* Transforma a caixa quadrada em círculo. */
+    border-radius: 50%;
+
+    background-color: #E5EEE7;
+    color: #28543D;
+
+    font-size: 1.75rem;
+    font-weight: 700;
+
+    /* Centralização vertical de uma única linha. */
+    line-height: 78px;
+
+    /* Centralização horizontal das iniciais. */
+    text-align: center;
+}
+/* =========================================
+   05. INFORMAÇÕES DO PERFIL
+========================================= */
+
+.nome {
+    color: #183C2D;
+    font-size: 1.75rem;
+    font-weight: 700;
+
+    line-height: 1.3;
+
+    /* Superior, horizontal e inferior. */
+    margin: 1rem 0 0.5rem;
+}
+
+.profissao {
+    color: #52635A;
+    font-size: 1rem;
+
+    /* Apenas margem inferior. */
+    margin: 0 0 0.25rem;
+}
+
+.localizacao {
+    color: #52635A;
+    font-size: 0.875rem;
+
+    margin: 0 0 1.25rem;
+}
+
+.descricao {
+    margin: 0;
+
+    /* Espaço entre o texto e a borda inferior. */
+    padding-bottom: 1rem;
+
+    /* Cria o divisor entre as informações
+       pessoais e a lista de habilidades. */
+    border-bottom: 1px solid #D8DDD5;
+}
+/* =========================================
+   06. HABILIDADES
+========================================= */
+
+.titulo-habilidades {
+    color: #28543D;
+    font-size: 0.875rem;
+    font-weight: 700;
+    margin: 1rem 0 0.5rem;
+}
+
+.lista-habilidades {
+    /* Remove os marcadores nativos. */
+    list-style: none;
+
+    /* Remove o espaçamento externo padrão. */
+    margin: 0;
+
+    /* Remove o recuo interno padrão da lista. */
+    padding: 0;
+}
+
+.item-habilidade {
+    /* Permite que as habilidades fiquem
+       lado a lado, como caixas individuais. */
+    display: inline-block;
+
+    background-color: #E5EEE7;
+    color: #28543D;
+
+    font-size: 0.875rem;
+    font-weight: 700;
+
+    /* Espaçamento interno vertical e horizontal. */
+    padding: 0.4rem 0.75rem;
+
+    /* Distância externa entre as habilidades. */
+    margin: 0.25rem;
+
+    border-radius: 6px;
+}
+/* =========================================
+   07. LINK DE CONTATO
+========================================= */
+
+.acao {
+    /* Faz o link ocupar sua própria linha. */
+    display: block;
+
+    /* Ocupa toda a largura interna do cartão. */
+    width: 100%;
+
+    /* Espaçamento superior. */
+    margin: 1rem auto 0;
+
+    /* Aumenta a área interna e clicável. */
+    padding: 0.75rem 1rem;
+
+    background-color: #183C2D;
+    color: #FFFFFF;
+
+    /* Remove o sublinhado nativo. */
+    text-decoration: none;
+
+    border-radius: 8px;
+    font-weight: 700;
+}
+/* Estado durante a passagem do ponteiro. */
+
+.acao:hover {
+    background-color: #28543D;
+}
+
+/* Indicação visual de foco. */
+
+.acao:focus-visible {
+    outline: 2px solid #28543D;
+    outline-offset: 4px;
+}
+/* =========================================
+   08. CRÉDITOS
+========================================= */
+
+.credito {
+    color: #52635A;
+    font-size: 0.75rem;
+
+    /* Espaçamento entre o cartão e o crédito. */
+    margin: 1.5rem 0 0;
+}

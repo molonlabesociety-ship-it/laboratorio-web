@@ -1,0 +1,250 @@
+/* =========================================
+01. CONFIGURAÇÕES GLOBAIS
+========================================= */
+
+*,
+*::before,
+*::after {
+box-sizing: border-box;
+}
+
+body {
+    background-color: #F6F0E7;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #342A24;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* =========================================
+02. CABEÇALHO
+========================================= */
+
+.cabecalho {
+    background-color: #35251E;
+    background-image: url('../img/graos.svg'); 
+    color: #FFFCF6;
+    text-align: center;
+    padding: 2.5rem 1rem;;
+}
+
+.rotulo {
+    font-size: 0.75rem;
+    font-weight: 300;
+    letter-spacing: 0.1rem;
+}
+
+.cabecalho > h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+    padding: 0;
+}
+
+.slogan {
+    font-size: 1.15rem;
+    font-style: italic;
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================================
+03. NAVEGAÇÃO
+========================================= */
+
+.navegacao a {
+    padding: 0.5rem 0.75rem;
+    border-radius: 10px;
+    display: inline-block;
+    font-size: 1.25rem;
+    color: #F5F1E8;
+    text-decoration: none;
+    margin: 2rem 1rem 0;
+}
+
+.navegacao a:hover {
+    background-color: #8A5030;
+}
+
+/* =========================================
+04. INTRODUÇÃO 
+========================================= */
+
+.conteudo {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2.5rem 1rem;
+}
+
+#titulo-apresentacao {
+    font-size: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+.apresentacao > p {
+    margin: 0.5rem 0rem;
+    padding: 0;
+}
+
+.link-destaque {
+    color: #FFFCF6;
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 600;
+    background-color: #8A5030;
+    padding: 0.8rem;
+    margin: 0.5rem 0;
+    border-radius: 8px;
+}
+
+/* =========================================
+05. CONTEUDO PRINCIPAL (ARTIGOS)
+========================================= */
+
+#titulo-cardapio {
+    margin: 2rem 0 0;
+    padding: 0;
+}
+
+#titulo-cardapio::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 5px;
+    background-color: #8A5030;
+    margin: 0;
+    padding: 0;
+}
+
+.introducao {
+    margin: 0.5rem 0;
+}
+
+.grupo-cardapio  {
+    background-color: #FFFCF6;
+    border: 2px solid #DDCDBA;
+    border-radius: 10px;
+    padding: 0.5rem 1rem;
+}
+
+.grupo-cardapio + .grupo-cardapio {
+    margin-top: 1.25rem;
+}
+
+.grupo-cardapio > h3 {
+    color: #8A5030;
+}
+
+.item-cardapio.especial {
+    background-color: #F6F0E7;
+    border-left-color: #8A5030;
+    border-radius: 5px;
+}
+
+
+.item-cardapio {
+    padding: 0.75rem;
+    border-left: 4px solid transparent;
+}
+
+.item-cardapio + .item-cardapio {
+    margin-top: 0.75rem;
+    border-top: 1px solid #DDCDBA;
+}
+
+.linha-item {
+    margin: 0;
+}
+
+.nome-item {
+    font-size: 1.125rem;
+    font-weight: 700;
+}
+
+.preco {
+    color: #8A5030;
+    font-size: 1.125rem;
+    font-weight: 700;
+    margin-left: 0.75rem;
+}
+
+.item-cardapio > .descricao {
+    color: #695B50;
+    margin: 0.25rem 0 0;
+}
+
+
+.etiqueta {
+    display: inline-block;
+    background-color: #EFE0CC;
+    color: #8A5030;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+}
+
+
+
+
+
+/* =========================================
+06. SOBRE
+========================================= */
+
+
+.visite {
+    background-color: #EFE0CC;
+    padding: 1rem;
+    margin-top: 1.25rem;
+    border-left: 4px solid #8A5030;
+    border-radius: 8px;
+}
+
+#visite > p {
+    margin: 0;
+    padding: 0.2rem 0;
+
+}
+
+#titulo-visite {
+    margin: 0;
+}
+
+/* =========================================
+07. RODAPÉ
+========================================= */
+
+.rodape {
+    background-color: #35251E;
+    color: #FFFCF6;
+    padding: 1rem;
+    margin: 0;
+    text-align: center;
+    text-decoration: none;
+}
+
+.rodape a {
+    display: inline-block;
+    border-radius: 12px;
+    text-decoration: none;
+    padding: 0.5rem 0.95rem;
+    color: #F6F0E7;
+}
+
+.rodape a:hover {
+    background-color: #8A5030;
+}
+
+.rodape a:focus-visible {
+    outline: 2px solid #914B32;
+    outline-offset: 4px;
+}

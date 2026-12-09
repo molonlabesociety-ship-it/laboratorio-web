@@ -1,0 +1,242 @@
+/* =========================================
+01. CONFIGURAÇÕES GLOBAIS
+========================================= */
+
+*,
+*::before,
+*::after {
+box-sizing: border-box;
+}
+
+body {
+   background-color: #F5F2EB;
+   font-family: Arial, Helvetica, sans-serif;
+   margin: 0;
+   padding: 0;
+   color: #29313A;
+   line-height: 1.6;
+}
+
+h1, h2, h3 {
+   font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* =========================================
+02. CABEÇALHO
+========================================= */
+
+.cabecalho {
+   background-color: #243447;
+   color: #FFFCF7;
+   text-align: center;
+   padding: 2.5rem 1rem;;
+}
+
+.rotulo {
+   font-size: 0.75rem;
+   font-weight: 500;
+   letter-spacing: 0.15rem;
+   margin: 0;
+   padding: 0;
+}
+
+.cabecalho > h1 {
+   font-size: 3.5rem;
+   margin: 0;
+}
+
+.slogan {
+   font-size: 1.125rem;
+   margin: 0;
+   padding: 0;
+   font-style: oblique;
+}
+
+/* =========================================
+03. NAVEGAÇÃO
+========================================= */
+
+.navegacao a {
+   display: inline-block;
+   text-decoration: none;
+   color: #FFFCF7;
+   padding: 0.5rem 0.95rem;
+   margin-top: 1rem;
+}
+
+.navegacao a:hover {
+   background-color: #914B32;
+   border-radius: 12px;
+}
+
+.navegacao a:focus-visible {
+   outline: 2px solid #914B32;
+   outline-offset: 4px;
+}
+
+/* =========================================
+04. INTRODUÇÃO 
+========================================= */
+
+.conteudo {
+   width: 100%;
+   max-width: 800px;
+   margin: 0 auto;
+   padding: 2.5rem 1rem;
+}
+
+#titulo-artigos {
+   font-size: 2rem;
+   margin: 0;
+   padding: 0;
+}
+
+#titulo-artigos::after {
+   content: "";
+   display: block;
+   width: 90px;
+   height: 5px;
+   background-color: #914B32;
+   margin: 0;
+}
+
+.introducao {
+   font-size: 1.25rem;
+   margin: 1.5rem 0;
+   padding: 0;
+}
+
+/* =========================================
+05. CONTEUDO PRINCIPAL (ARTIGOS)
+========================================= */
+
+.artigo.destaque {
+   border-left: 5px solid #914B32;
+   margin-bottom: 1.25rem;
+}
+
+
+.artigo + .artigo {
+   margin-bottom: 1.25rem;
+}
+
+.artigo {
+   background-color: #FFFCF7;
+   padding: 1.25rem;
+   border: 1px solid #D9D2C5;
+   border-radius: 10px;
+}
+
+
+.categoria {
+   color: #914B32;
+   font-size: 1rem;
+   font-weight: 600;
+   letter-spacing: 0.25rem;
+   text-transform: uppercase;
+   margin: 0;
+}
+
+.etiqueta {
+   background-color: #F1E0D3;
+   text-transform: none;
+   letter-spacing: normal;
+   padding: 0.35rem;
+   margin: 0;
+   border-radius: 5px;
+}
+
+.artigo > h3 {
+   font-size: 1.5rem;
+   margin: 0;
+   padding: 0;
+}
+
+.metadados {
+   font-size: 0.875rem;
+   color: #56616D;
+   margin: 0;
+   padding: 0;
+}
+
+.resumo {
+   font-size: 1rem;
+   padding: 0.5rem 0;
+   margin: 0;
+}
+
+.trecho {
+   background-color: #F5F2EB;
+   padding: 0.5rem;
+   margin: 0;
+   border-left: 5px solid #D9D2C5;
+   font-style: italic;
+   margin: 0;
+}
+
+.link-artigo {
+   display: inline-block;
+   text-decoration: none;
+   color: #243447;
+   font-weight: 600;
+   margin-top: 0.75rem;
+}
+
+.link-artigo:hover {
+   color: #914B32;
+}
+
+/* =========================================
+06. SOBRE
+========================================= */
+
+#sobre {
+   background-color: #E8EDF0;
+   color: #243447;
+   padding: 1.25rem;
+   margin: 0;
+}
+
+.nota-editorial {
+   border-left: 5px solid #243447;
+   border-radius: 8px;
+}
+
+#titulo-sobre {
+   margin: 0;
+   padding: 0;
+}
+
+#titulo-sobre + p {
+   padding: 0.5rem 0;
+   margin: 0;
+}
+
+/* =========================================
+07. RODAPÉ
+========================================= */
+
+.rodape {
+   background-color: #243447;
+   color: #FFFCF7;
+   padding: 1rem;
+   margin: 0;
+   text-align: center;
+}
+
+.rodape a {
+   text-decoration: none;
+   color: #FFFCF7;
+   padding: 0.5rem 0.95rem;
+   margin-top: 1rem;
+}
+
+.rodape a:hover {
+   background-color: #914B32;
+   border-radius: 12px;
+}
+
+.rodape a:focus-visible {
+   outline: 2px solid #914B32;
+   outline-offset: 4px;
+}

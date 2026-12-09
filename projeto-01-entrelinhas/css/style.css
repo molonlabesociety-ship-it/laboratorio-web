@@ -1,0 +1,176 @@
+*,
+*::before,
+*::after {
+box-sizing: border-box;
+}
+
+body {
+   margin: 0;
+   padding: 0;
+   background-color:#F5F1E8;
+   color: #292720;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   line-height: 1.6;
+}
+
+
+
+.cabecalho {
+   background-image: url('../img/padrao.svg');  
+   background-color:#30251F;
+   color: #F5F1E8;
+   text-align: center;
+   padding: 3rem 1rem;
+}
+
+.rotulo {
+   font-size: 0.75rem;
+   font-weight: 700;
+   letter-spacing: 0.08em;
+}
+
+h1 {
+   font-size: 3.0rem;
+   font-weight: 700;
+   line-height: 1.2;
+   margin:0;
+   padding:0;
+}
+
+.slogan {
+   font-size: 1.25rem;
+   font-style: italic;
+   margin: 0;
+   padding: 0;
+}
+
+.navegacao a {
+   padding: 0.5rem 0.75rem;
+   border-radius: 10px;
+   display: inline-block;
+   font-size: 1.45rem;
+   color: #F5F1E8;
+   text-decoration: none;
+   margin: 3rem 1rem 0;
+}
+
+.navegacao a:hover {
+   background-color: #714C2D;
+}
+
+.conteudo {
+   width: 100%;
+   max-width: 800px;
+   margin: 0 auto;
+   padding: 3rem 1rem;
+}
+
+#titulo-catalogo {
+   font-size: 2.5rem;
+   font-weight: 700;
+   margin: 0 0 1rem;
+   border-bottom: 2px solid #714C2D;
+}
+
+.introducao {
+   font-size: 1.25rem;
+   font-weight: 400;
+   line-height: 1.6;
+   margin: 3;
+}
+
+.livro {
+   border: 2px solid #D8CCBA;
+   padding: 2rem 1rem;
+   margin: 2rem 0 0 0;
+   background-color: #FFFCF6;
+   border-radius: 10px;
+}
+
+#livro-destaque {
+   border-left: 5px solid #A77B45;
+}
+
+.etiqueta {
+   background-color: #EDE3D1;
+   padding: 0.35rem;
+   font-size: 0.85rem;
+   font-weight: 600;
+   border-radius: 5px;
+}
+
+h3 {
+   color: #714C2D;
+   font-size: 1.8rem;
+   font-weight: 700;
+   line-height: 1.2;
+   margin: 0.5rem 0 0rem;
+   padding: 0;
+}
+
+.autor {
+   font-size: 1.10rem;
+   font-weight: 400;
+   font-style: italic;
+   margin: 0;
+}
+
+.descricao {
+   font-size: 1.25rem;
+   margin: 1rem 0;
+   padding: 0;
+   border-bottom: 2px solid #D8CCBA;  
+}
+
+.preco {
+   color: #714C2D;
+   font-size: 1.75rem;
+   font-weight: 700;
+   margin: 0;
+   padding: 0;
+}
+
+.disponibilidade {
+   font-size: 1rem;
+   font-weight: 500;
+   padding-left: 1rem;
+   color: green;
+}
+
+.disponibilidade-indisponivel {
+   font-size: 1rem;
+   font-weight: 600;
+   padding-left: 1rem;
+   color: #983E36;
+}
+
+#sobre {
+   background-color:#EDE3D1;
+   margin-top: 2rem;
+   padding: 1rem 1rem;
+   border-left: 5px solid #A77B45;
+   font-size: 1.25rem;
+   border-top-right-radius: 10px;
+}
+
+#titulo-sobre {
+   font-size: 1.75rem;
+   margin: 0;
+   padding: 0;
+}
+
+.rodape {
+   background-color: #30251F;
+   text-align: center;
+   color:#FFFCF6;
+   font-size: 1rem;
+   font-weight: 400;
+   margin:0;
+   padding: 1.25rem;
+}
+
+
+.rodape a {
+   color: #FFFCF6;
+   text-decoration: underline;
+}
