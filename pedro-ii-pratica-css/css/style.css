@@ -1,0 +1,275 @@
+/* ==================================================
+   01. IMPORTAÇÃO DAS FONTES CUSTOMIZADAS
+================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Libre+Baskerville:wght@400;700&family=Lora:ital,wght@0,400;0,700;1,400&display=swap');
+
+
+/* ==================================================
+   02. CONFIGURAÇÕES GLOBAIS
+================================================== */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F5F0E6;
+    color: #292720;
+    font-family: 'Lora', Georgia, serif;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+
+/* ==================================================
+   03. CABEÇALHO
+================================================== */
+
+#inicio {
+    background-color: #183C2D;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.titulo-principal {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 3rem;
+    font-weight: 600;
+    line-height: 1.25;
+    color: #B89A56;
+    margin: 0 0 1rem;
+}
+
+.subtitulo {
+    color: #FFFCF5;
+    font-size: 1.05rem;
+    font-style: italic;
+    margin: 0 0 1.5rem;
+}
+
+
+/* ==================================================
+   04. MENU DE NAVEGAÇÃO
+================================================== */
+
+.navegacao {
+    background-color: #143527;
+    border: 1px solid #B89A56;
+    border-radius: 10px;
+    display: inline-block;
+    max-width: 100%;
+    padding: 0.5rem 1rem;
+}
+
+.menu {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu-item {
+    display: inline-block;
+    margin: 0.25rem;
+}
+
+/* Separadores dourados entre os itens do menu */
+
+.menu-item + .menu-item::before {
+    content: '•';
+    color: #B89A56;
+    margin-right: 0.5rem;
+}
+
+.menu-link {
+    font-family: 'Libre Baskerville', Georgia, serif;
+    font-size: 0.9rem;
+    color: #FFFCF5;
+    text-decoration: none;
+}
+
+.menu-link:hover {
+    color: #B89A56;
+    text-decoration: underline;
+}
+
+.menu-link:focus-visible,
+.link-retorno:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+}
+
+
+/* ==================================================
+   05. CONTEÚDO PRINCIPAL
+================================================== */
+
+#conteudo {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+/* Estilos compartilhados entre todas as seções */
+
+.secao {
+    background-color: #FFFCF5;
+    border: 1px solid #CFC2A9;
+    padding: 1.5rem;
+    margin: 0 0 1.5rem;
+}
+
+.titulo-secao {
+    font-family: 'Libre Baskerville', Georgia, serif;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #183C2D;
+    margin: 0 0 1rem;
+}
+
+.texto {
+    font-size: 1.05rem;
+    margin: 0 0 1rem;
+}
+
+/* Remove o espaçamento inferior do último parágrafo */
+
+.secao > .texto:last-child,
+.destaque > .texto:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ==================================================
+   06. FOTOGRAFIA E LEGENDA
+================================================== */
+
+.figura {
+    text-align: center;
+    margin: 1.5rem 0;
+}
+
+.retrato {
+    width: 320px;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #B89A56;
+    padding: 10px;
+    background-color: #E6DCC8;
+}
+
+.legenda {
+    font-size: 0.875rem;
+    font-style: italic;
+    color: #6B6255;
+    margin-top: 0.5rem;
+}
+
+
+/* ==================================================
+   07. SEGUNDO REINADO
+================================================== */
+
+.titulo-secundario,
+.titulo-destaque {
+    font-family: 'Libre Baskerville', Georgia, serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #702F35;
+    margin: 0 0 0.75rem;
+}
+
+.lista-acontecimentos {
+    margin: 0 0 1.5rem;
+    padding-left: 1.5rem;
+    font-size: 1.05rem;
+}
+
+.acontecimento {
+    margin-bottom: 0.5rem;
+}
+
+/* Personalização das bolinhas da lista */
+
+.acontecimento::marker {
+    color: #B89A56;
+}
+
+.destaque {
+    background-color: #E6DCC8;
+    padding: 1.25rem;
+    border-left: 4px solid #B89A56;
+    border-radius: 6px;
+}
+
+
+/* ==================================================
+   08. LINHA DO TEMPO
+================================================== */
+
+.cronologia {
+    margin: 0;
+    padding-left: 2rem;
+    font-size: 1.05rem;
+}
+
+.evento {
+    padding: 0.65rem 0.75rem;
+}
+
+/* Aplica um fundo diferente aos itens ímpares */
+
+.evento:nth-child(odd) {
+    background-color: #F5F0E6;
+}
+
+.evento::marker {
+    color: #183C2D;
+    font-weight: 700;
+}
+
+.data {
+    color: #183C2D;
+    font-weight: 700;
+}
+
+
+/* ==================================================
+   09. LINK DE RETORNO
+================================================== */
+
+.retorno {
+    text-align: center;
+    margin: 0;
+    padding: 0.5rem;
+}
+
+.link-retorno {
+    color: #183C2D;
+}
+
+.link-retorno:hover {
+    color: #702F35;
+}
+
+
+/* ==================================================
+   10. RODAPÉ
+================================================== */
+
+#rodape {
+    background-color: #143527;
+    padding: 1.25rem 1rem;
+    text-align: center;
+    border-top: 2px solid #B89A56;
+}
+
+.credito {
+    color: #FFFCF5;
+    font-size: 0.9rem;
+    margin: 0;
+}

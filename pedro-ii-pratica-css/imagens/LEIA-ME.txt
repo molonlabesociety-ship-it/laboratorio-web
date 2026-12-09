@@ -1,0 +1,3 @@
+Copie para esta pasta a fotografia Pedro_II_1865_01.jpg do seu projeto original.
+Mantenha exatamente esse nome, incluindo a extensão .jpg.
+A fotografia não acompanha este pacote.
