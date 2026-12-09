@@ -1,0 +1,180 @@
+/* =========================================
+01. CONFIGURAÇÕES GLOBAIS
+========================================= */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F5F0E6;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    color: #302A25;
+}
+
+h1,
+h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* =========================================
+02. ESTRUTURA DA PÁGINA
+========================================= */
+
+.cabecalho {
+    background-color: #35251C;
+    text-align: center;
+    padding: 2rem 1rem;}
+
+.rotulo {
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: #FFFCF7;
+    letter-spacing: 0.5em;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+h1 {
+    color: #FFFCF7;
+    font-size: 2.5rem;
+    font-weight: 700;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.2;
+    margin: 1rem 0;
+
+}
+
+.subtitulo {
+    color: #FFFCF7;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.125rem;
+    font-weight: 400;
+    border-bottom: 1px solid #A77B51;
+    padding-bottom: 1.5rem;
+}
+
+.menu {
+    list-style: none;
+    margin: 0;    
+    padding: 0;
+}
+
+.menu-item {
+    display: inline-block;
+    color: #FFFCF7;
+}
+
+
+.menu-link {
+    display: inline-block;
+    color: #FFFCF7;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    font-weight: 400;
+}
+
+.menu-link:hover {
+    background-color: #795139;
+    border-radius: 5px;
+}
+
+.menu-link:focus-visible {
+    outline: 2px solid #DFD3C1;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+03. CONTEÚDO DA PÁGINA
+========================================= */
+
+.conteudo {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.secao {
+    border: 1px solid #A77B51;
+    border-radius: 1rem;
+    margin: 0 0 2rem;
+    padding: 2rem;
+    background-color: #FFFCF7;
+}
+
+h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0 0 1rem;
+    border-bottom: 2px solid #A77B51;
+    padding-bottom: 1rem;
+    color: #35251C;
+}
+
+.secao p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 0 0 1rem;
+}
+
+.figura img {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+}
+
+.figura figcaption {
+    font-style: italic;
+    font-size: 0.8125rem;
+    color: #6D6258;
+    margin-top: 0.5rem;
+}
+
+
+
+.linha-tempo {
+    padding: 0;
+    margin: 0;
+}
+
+.linha-tempo-item {
+    border-bottom: 1px solid #A77B51;
+    line-height: 1.5;
+    padding: 0.75rem 0;
+}
+
+.linha-tempo-item:last-child {
+    border-bottom: none;
+}
+
+
+.fontes {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+}
+
+
+.fontes-link {
+    color: #35251C;
+    text-decoration: none;
+}
+.fontes-link:hover {
+    color: #795139;
+    text-decoration: underline;
+}
+
+.rodape {
+    background-color: #35251C;
+    color: #FFFCF7;
+    text-align: center;
+    padding: 1rem;
+}
+
+
+
