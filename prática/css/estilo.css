@@ -1,0 +1,35 @@
+h1 {
+    color: lawngreen;
+}
+
+a {
+  margin: 30;
+  background-color:white;
+  font-family: Arial, sans-serif;
+  color: #134e4a;
+}
+
+p {
+    color: #FF00FF;
+    font-size: 25px;
+    font-family: cursive;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 5px;
+    border-color: #134e4a;
+}
+
+
+li {
+    background-color: blue;
+    border: solid 3px; color: lightblue;
+}
+
+table {
+    background-color: coral; 
+    border: solid 3px; color: brown;
+}
+
+td {
+    border: solid 3px; color: black;
+}

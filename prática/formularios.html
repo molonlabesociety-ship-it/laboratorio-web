@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Contacto</title>
+</head>
+<body>
+
+    <h1>Formulario de contacto</h1>
+
+    <!--
+    
+    form -> (formulário) é um elemento HTML que permite a criação de formulários para a coleta de dados do usuário. 
+    input -> (entrada) é um elemento HTML usado para criar campos de entrada de dados, como caixas de texto, senhas, botões de envio, entre outros.
+    submit -> (enviar) é um tipo de botão de envio em um formulário HTML que envia os dados preenchidos pelo usuário para o servidor para processamento.
+    button -> (botão) é um elemento HTML usado para criar botões interativos em uma página da web, que podem ser clicados para executar ações específicas, 
+    como enviar um formulário ou acionar scripts.
+    
+    -->
+
+    <form action="processar_formulario.php" method="POST">
+
+        <!-- Entrada de dados com INPUT -->
+
+        Email: <br>
+        <input type="email" name="email" placeholder="Digite seu email"> <br>
+
+        Senha: <br>
+        <input type="password" name="senha" placeholder="Digite sua senha"> <br>
+
+        Comentário: <br>
+        <textarea name="comentario" placeholder="Digite seu comentário"></textarea>
+
+        <br>
+
+        <!-- Botão de envio -->
+
+        <!--
+
+        <input type="submit" value="Enviar">
+        
+        -->
+
+        <button type="submit">
+                <img src="imagens/b4.jpg" width="10"> Entrar
+        </button>
+
+
+    </form>
+    
+</body>
+</html>

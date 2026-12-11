@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-classe e pseudo-elemento</title>
+
+    <style>
+
+        /*Pseudo-classe - É mais usado para aplicação de formatações em link's (a)
+        div:hover {
+        background-color: aquamarine;
+        color: yellow;
+        }
+        */
+        
+        a {  
+        text-decoration: none;
+        color: green;
+        padding: 0.5em 1em;
+        border-radius: 1em;
+        }
+
+        /*links não visitados*/
+        a:link {
+        color: gray;
+        }
+
+        a, a:link {
+        color: blueviolet;  
+        }
+
+        /*links visitados*/
+        a:visited {
+        color: red;
+        }
+
+        /*links hover*/
+        a:hover {
+        background-color: dodgerblue;
+        color: white;
+        }
+
+        /*Links Ativos*/
+        a:active {
+        background-color:darkcyan;
+        }
+
+        /*Formulários*/
+        input:checked {
+        margin-left: 20px;
+        }
+
+        input:focus {
+        background-color: darkcyan;
+        color: white;
+        }
+
+        input:required {
+        border: 2px solid yellow;
+        }
+
+        /*Pseudo-elementos*/
+        p::first-line {
+        color: red;
+        }
+
+        p::first-letter {
+        font-size: 3em;
+        color: rgb(3, 219, 75);
+        }
+
+        h2::first-letter {
+        font-size: 3em;
+        font-weight: 900;
+        }
+
+        p::selection {
+        background-color: cornflowerblue;
+        }
+
+        h2::before {
+        content: "{";
+        color: darkgreen;
+        }
+
+        h2::after {
+        content: "}";
+        color: darkgreen;
+
+        }
+
+
+
+
+    
+    </style>
+
+</head>
+<body>
+
+    <div>
+        Conteúdo DIV
+    </div>
+
+    <h2>Conteúdo do h2</h2>
+
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolor velit inventore saepe id porro officiis illo accusamus, quidem nisi cumque, error natus facere eveniet. Tempore at inventore quibusdam adipisci qui.</p>
+    
+    <a href="https://www.google.com/">SpaceX</a> |
+    <a href="https://www.facebook.com/">Claude</a> |
+    <a href="https://www.mkjiuvyhvty.com/">Grok</a>
+
+    <h2>Formulários</h2>
+
+    <input type="checkbox">Aceito <br>
+    <input type="radio" name="opcao"> Sim <br>
+    <input type="radio" name="opcao"> Não <br>
+    <input type="text" required placeholder="Digite Seu nome">
+
+</body>
+</html>

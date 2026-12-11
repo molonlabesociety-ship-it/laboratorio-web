@@ -1,0 +1,26 @@
+/* Este é um arquivo CSS externo. */
+body {
+  margin: 0;
+  background-color: #f0fdfa;
+  font-family: Arial, sans-serif;
+  color: #134e4a;
+}
+
+.conteudo {
+  max-width: 680px;
+  margin: 48px auto;
+  padding: 24px;
+}
+
+h1 { color: #0f766e; }
+p { line-height: 1.6; }
+.destaque {
+  background-color: #ccfbf1;
+  border: 1px solid #5eead4;
+  border-radius: 12px;
+  padding: 16px;
+  font-weight: bold;
+}
+a { color: #115e59; }
+a:hover { color: #9a3412; }
+a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 3px; }

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herança e Especificidade</title>
+
+    <style>
+
+        /*
+        Herança -> Permite que definamos uma formatação no elemento PAI (BODY, por exemplo) e todos os outros elementos também herdarão esta formatação. Nem todas as formatações são herdadas.
+        */
+
+        /*
+        Especificidade -> É a maneira como os navegadores definem quais
+        valores de propriedades são os mais relevantes para o elemento a ser 
+        utilizado. A especificidade é baseada apenas nas regras impostas na 
+        composição de diferentes tipos de seletores.
+        
+        
+        h1 {
+        font-family: Arial, Helvetica, sans-serif;
+        color: darkgreen;
+        border: 1px solid black;
+        }
+        */
+
+        /*
+        p {
+        font-family: Arial, Helvetica, sans-serif;
+        color: blue;
+        }
+        */
+
+
+        /*
+        Neste caso abaixo, o navegador definiu que a classe (.destaque) tem um peso maior.
+        */
+
+        /*
+        Ordem de aplicação das formatações: 
+        1. Regra com !important
+        2. Seletores mais específicos
+        3. Última regra processada
+        (o 'important' não deve ser usado com muita frequência. Via de regra: NÃO UTILIZE!)
+
+        Seletores mais específicos: 
+
+        1) Inline style
+        2) ID's
+        3) Classes, atributos e pseudo-classe
+        4) Elementos e pseudo-elementos 
+        */
+        /*
+        p {
+        color: red;    
+        }
+
+        p {
+        color: darkgreen;    
+        }
+        
+
+        .promocao {
+        color: hotpink;
+        }
+
+        #paragrafo {
+        color: darkcyan;
+        }
+
+        */
+        p {
+        color: yellow;
+        background-color: black;
+        }
+
+        .destaque {
+        color: green;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <h1>Títulos</h1>
+
+
+    <p class="destaque">sit amet consectetur adipisicing elit. 
+    Perferendis dignissimos, modi commodi labore aliquid eos aperiam 
+    laudantium enim qui ab voluptate pariatur, corporis, alias voluptatem 
+    voluptas at. Asperiores, et odit!
+    </p>
+
+    
+    <p>
+    Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+    Perferendis dignissimos, modi commodi labore aliquid eos aperiam 
+    laudantium enim qui ab voluptate pariatur, corporis, alias voluptatem 
+    voluptas at. Asperiores, et odit!
+    </p>
+    
+    
+</body>
+</html>

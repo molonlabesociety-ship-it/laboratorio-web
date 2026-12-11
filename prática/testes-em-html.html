@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Uma página de estudo sobre desenvolvimento web.">
+  <title>Minha página de estudos</title>
+</head>
+<body>
+  <header>
+    <h1>Meu caderno de desenvolvimento web</h1>
+    <nav aria-label="Navegação principal">
+      <ul>
+        <li><a href="#conceitos">Conceitos</a></li>
+        <li><a href="#recursos">Recursos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="conceitos">
+      <h2>O que estou aprendendo</h2>
+      <p>HTML organiza o conteúdo e sua <strong>semântica</strong>.</p>
+      <p>CSS cuida da apresentação; JavaScript acrescenta comportamento.</p>
+
+      <h3>Etapas de estudo</h3>
+      <ol>
+        <li>Estudar a estrutura HTML.</li>
+        <li>Praticar com CSS.</li>
+        <li>Adicionar interatividade com JavaScript.</li>
+      </ol>
+    </section>
+
+    <section id="recursos">
+      <h2>Material de estudo</h2>
+      <figure>
+        <img src="imagens/html-estudo.jpg" alt="Caderno aberto ao lado de um computador">
+        <figcaption>Organização dos estudos.</figcaption>
+      </figure>
+
+      <p>Consulte a <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML">documentação HTML da MDN</a>.</p>
+
+      <table>
+        <caption>Tecnologias fundamentais</caption>
+        <thead>
+          <tr><th scope="col">Tecnologia</th><th scope="col">Função</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">HTML</th><td>Estrutura</td></tr>
+          <tr><th scope="row">CSS</th><td>Apresentação</td></tr>
+          <tr><th scope="row">JavaScript</th><td>Comportamento</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Aula em vídeo</h3>
+      <video controls width="640" poster="imagens/capa-video.jpg">
+        <source src="midia/aula.mp4" type="video/mp4">
+        <track kind="captions" src="legendas/aula.vtt" srclang="pt-BR" label="Português">
+        Seu navegador não oferece suporte a este vídeo.
+      </video>
+    </section>
+
+    <section id="contato">
+      <h2>Enviar uma mensagem</h2>
+      <form action="/contato" method="post">
+        <label for="nome">Nome:</label>
+        <input id="nome" name="nome" type="text" required>
+
+        <label for="email">E-mail:</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 — Meu caderno de estudos.</p>
+  </footer>
+</body>
+</html>

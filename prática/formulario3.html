@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+</head>
+<body>
+
+       <form action="trello.html">
+ 
+
+        <h1>Exercício de Formulários</h1>
+        <!-- 
+            fieldset -> conjunto de campos
+            lengend -> lengenda para conunto de campos 
+        -->
+
+        <fieldset>
+
+            <legend>Dados Pessoais</legend>
+
+            <label for="nome">Nome:</label><br>
+            <input type="nome" id="nome" name="nome" id="nome"><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" id="email"><br>
+
+            <input type="checkbox" name="Receber" id="Receber"><br>
+            <label for="Receber">Quero Receber E-mail</label><br>
+
+            <label for="senha">Senha:</label><br>
+            <input type="password" id="senha" name="senha" id="senha"><br>
+
+
+        </fieldset>
+
+        <fieldset>
+
+            <legend>Informações Adicionais</legend>
+
+           <input type="radio" name="dados" id="pf" value="pf">
+           <label for="pf">Pessoa Física</label>
+
+           <input type="radio" name="dados" id="pj" value="pj">
+           <label for="pj">Pessoa Jurídica</label>
+
+           </fieldset>
+
+        <br>
+        <input type="submit" value="Cadastrar">
+
+    </form>
+
+    
+</body>
+</html>

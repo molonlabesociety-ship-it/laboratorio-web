@@ -1,0 +1,16 @@
+.topo {
+    background: #FFF433;
+}
+
+#meio {
+    background:#CDCDCD;
+}
+
+.fim {
+    background: #FF9D22;
+}
+
+#rod {
+    border: solid 2px;
+    color: black;
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagem de Fundo</title>
+
+    <style>
+
+        /*
+        repeat -> é repetida horizontal e vertical
+        repeat-x -> é repetida na horizontal
+        repeat-y -> é repetida na vertical
+        no-repeat -> imagem é exibida apenas uma vez
+        */
+
+        /*
+        background-attachment 
+
+        fixed -> a imagem de fundo permanece na mesma posição na página
+        scrool-> é repetida na horizontala imagem de fundo move-se com a conteúdo quando o usuário tola a página
+        */
+
+        /*
+        background-position 
+        Quando a imagem não é repetida, você pode posicionar a imagem 
+        horizontal: left, center, right
+        vertical: top, center bottom
+        * Necessário escolher dois valores, senão será utilizado center como segundo valor.
+
+        */
+
+        /*
+        TODAS AS PROPRIEDADES RESUMIDAS
+
+        Ordem: cor, imagem, repeat, attachmente, position
+
+        .caixa {
+            width: 800px;
+            height: 500px;
+            border: 3px solid red;
+            background: dodgerblue 
+                        url(img/fundo-css-escuro.png)
+                        repeat-x
+                        scroll
+                        left top;
+
+        */
+
+        
+        .caixa {
+            width: 800px;
+            height: 500px;
+            border: 3px solid red;
+            background-image: url(img/fundo-css-escuro.png);
+            background-repeat: repeat;
+            background-attachment: fixed;
+            background-position: center;
+        }
+        
+
+    </style>
+
+</head>
+<body>
+
+    <div class="caixa">
+
+            <h1>Título do texto</h1>
+
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing. 
+                    Elit libero harum ipsam accusantium in masculinity.
+                </p>
+    </div>
+    
+</body>
+</html>

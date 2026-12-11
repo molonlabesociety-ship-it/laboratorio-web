@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+</head>
+<body>
+
+    <h1>Formulários</h1>
+
+    <form action="processar.php" method="post">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" id="email">
+
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" id="nome">
+
+        <br>
+
+        <h2>Mais elementos de formulário</h2>
+
+        <h3>Gênero</h3>
+
+        <!--
+        Botões de rádio
+        -->
+
+        <input type="radio" name="genero" id="masculino" value="masculino">
+        <label for="masculino">Masculino</label>
+
+        <input type="radio" name="genero" id="feminino" value="feminino">
+        <label for="feminino">feminino</label>
+
+        <input type="radio" name="genero" id="Não quero declarar" value="Não quero declarar">
+        <label for="Não quero declarar">Não quero declarar</label>
+
+        <br>
+
+        <h3>Esportes</h3>
+
+         <!--
+        Caixa de Verificação
+        -->
+
+        <input type="checkbox" name="esportes" value="Futebol" id="Futebol">
+        <label for="Futebol">Futebol</label>
+
+        <input type="checkbox" name="esportes" value="Futsal" id="Futsal">
+        <label for="Futsal">Futsal</label>
+
+        <input type="checkbox" name="esportes" value="Vôlei" id="Vôlei">
+        <label for="Vôlei">Vôlei</label>
+
+
+        <h3>Países:</h3>
+
+          <!--
+        Caixas Susoensas 
+        -->
+
+        <select name="países">
+            <option value="">Selecione...</option>
+            <option value="Dinamarca">Dinamarca</option>
+            <option value="Reino Unido">Reino Unido</option>
+            <option value="Singapura">Singapura</option>
+            <option value="Reino do Daomé">Reino do Daomé</option>
+        </select
+
+        <br>
+
+        <h3>Uploud de Arquivos</h3>
+        <input type="file" name="Arquivos">
+
+        <br>
+
+    </form>
+
+    <form>
+        <h2>Fieldset $ legends</h2>
+        <!-- 
+            fieldset -> conjunto de campos
+            lengend -> lengenda para conunto de campos     
+        -->
+        <fieldset>
+            <legend>
+
+            Dados pessoais <br>
+
+            <label for="email2">Email:</label>
+            <input type="email2" id="email2" name="email2" id="email2">
+
+            <label for="nome2">Email:</label>
+            <input type="nome2" id="nome2" name="nome2" id="nome2">
+
+            <label for="idade">Idade:</label>
+            <input type="idade" id="idade" name="idade" id="idade">
+
+            </legend>
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Enviar Tudo Agora">
+
+    </form>
+
+</body>
+</html>

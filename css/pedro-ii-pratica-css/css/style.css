@@ -1,0 +1,174 @@
+body {
+margin: 0;
+background-color: #F5F0E6;
+color: #292720;
+font-family: "Lora", Georgia, serif;
+
+}
+
+* {
+box-sizing: border-box;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Libre+Baskerville:wght@400;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap");
+
+#inicio {
+background-color:#183C2D;
+text-align: center;
+padding: 30px;
+}
+
+.titulo-secao,
+.titulo-secundario,
+.titulo-destaque,
+.menu {
+font-family: "Libre Baskerville", Georgia, serif;
+}
+
+.titulo-principal {
+font-size: 3em;
+color: #B89A56;
+font-family: "Cinzel", Georgia, serif;
+font-weight: 600;
+}
+
+.subtitulo {
+color: white;
+font-size: 1.2em;
+font-style: italic;
+}
+
+.navegacao {
+width: fit-content;
+max-width: 100%;
+margin: 0 auto;
+padding: 5px 15px;
+box-sizing: border-box;
+}
+
+.menu {
+margin: 0;
+padding: 0;
+list-style: none;
+text-align: center;
+}
+
+.menu-item {
+display: inline-block;
+padding: 9px 11px;
+margin: 4px;
+}
+
+.menu-item::marker {
+color: #B89A56;
+}
+
+.menu-link {
+color: white ;
+}
+.menu-link:hover {
+color: #B89A56;
+text-decoration: underline;
+}
+
+.menu-link:focus-visible {
+outline: 2px solid #B89A56;
+outline-offset: 4px;
+color: white;
+}
+
+#conteudo {
+background-color: #F5F0E6;
+padding: 20px;
+width: 90%;
+max-width: 1000px;
+margin: 0 auto;
+padding: 20px;
+}
+
+.secao {
+background-color: #FFFCF5;
+border: 1px solid #CFC2A9;
+padding: 20px;
+margin: 0 0 20px;
+}
+
+.retrato {
+border: 1px solid #B89A56;
+padding: 10px;
+background: color #e6dcc8;
+max-width: 100%;
+height: auto;
+}
+
+.figura {
+text-align: center;
+margin: 20px 0;
+}
+
+.legenda {
+font-size: 1.1em;
+font-weight: 400;
+font-style: italic;
+}
+
+
+.titulo-secao {
+font-size: 2em;
+color: #183C2D;
+}
+
+.texto {
+font-size: 1.3em;
+}
+
+.titulo-secundario {
+font-size:1.3em;
+color: #702F35;
+}
+
+.lista-acontecimentos {
+color: black;
+font-size: 1.2em;
+}
+
+.destaque {
+background-color:#E6DCC8;
+padding: 20px;
+border-radius: 10px;
+}
+
+.titulo-destaque {
+color: #702F35;
+font-size: 1.3em;
+font-weight: 700;
+}
+
+
+.cronologia {
+font-size: 1.2em;
+font-weight: 400;
+}
+
+.link-retorno {
+color: #183C2D;
+}
+
+.retorno {
+text-align: center;
+padding: 10px;
+}
+
+#rodape {
+background-color: #143527;
+padding: 20px;
+text-align: center;
+}
+
+.credito {
+color: white;
+}
+
+.acontecimento::marker {
+    color: #B89A56;
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mais Sobre Seletores</title>
+
+    <style>
+
+        /*
+        SELETOR UNIVERSAL: *{}
+        Quando usá-lo? Como os elementos já vêm como uma formatação próprio, o idela será usá-lo para zerar essas formatações e configurar do zero à nossa maneira. 
+        */
+
+        /*
+        SELETOR DE TEXTO: h1, h2, h3, p {}
+        Pode selecionar elementos de maneira simutânea. 
+        */
+
+        /*
+        SELETOR DE CLASSE: .destaque, .texto {}
+        Usando sempre o (.) - É possível usar mais de uma classe dentro do mesmo elemento.
+        Podemos também limitar a classe para ser usada em um elemento específico:
+        Veja: p.titulo {} (a classe será usada apenas em parágrafos)
+        */
+
+
+        /*
+        SELETOR DE ID (#)
+        */
+
+        /*
+        SELETOR DE FILHO: div>h1 {} - Seleciona quaisquer elemento <h1> que são filhos de <div>, mas não seleciona outros elementos <h1> na página.
+        */
+
+        /*
+        SELETOR DE DESCENDENTE: div h1 {} - Seleciona um elemento que é descendente de outro elemento especificado, e não apenas o filho direto desse elemento.
+        */
+
+        /*
+        SELETORES DE IRMÃOS:
+        Adjacente: seleciona um elemento que é irmão próximo do outro h1+p{} - Seleciona o primeiro elementom<p> depois de qualquer elemento <h1>
+        Irmão Geral: Seleciona um elemento que é irmão de outro, não precisando ser o elemento próximo h1~p {} - Sleciona elementos <p> que sejam irmãos de <h1>, se houver dois elementos <p> será selecionado os dois.
+        */
+
+        /*
+        * {
+        margin: 1em;
+        padding: 0.5em;
+        border: 1px solid dodgerblue;
+        }
+        */
+        /*
+        h1 {
+        color: #06641A;
+        }
+        */
+
+        h1::first-line {
+        background: greenyellow;
+        }
+
+        h1+p {
+        border-top: 2px solid black;
+        padding-top: 10px;
+        }
+
+        /*
+        p>a {
+        background: purple;
+        color: white;
+        }
+        */
+
+        a:hover {
+        background: purple;
+        color: white;
+        }
+
+        p.destaque {
+        color: purple;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <h1>Título da Página</h1>
+
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Atque nesciunt dolorum itaque, tempore, perferendis unde minima qui non provident. 
+        Doloremque similique dolore blanditiis cupiditate autem quo esse modi ab ullam?<br>
+        <a href="">Leia Mais</a> -
+        <a href="">Gostei</a>
+    </p>
+
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Atque nesciunt dolorum itaque, tempore, perferendis unde minima qui non provident. 
+        Doloremque similique dolore blanditiis cupiditate autem quo esse modi ab ullam?
+        
+    </p>
+
+    <h2>Subtítulo da página</h2>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Atque nesciunt dolorum itaque, tempore, perferendis unde minima qui non provident. 
+        Doloremque similique dolore blanditiis cupiditate autem quo esse modi ab ullam?
+    </p>
+
+    <p class="destaque">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Atque nesciunt dolorum itaque, tempore, perferendis unde minima qui non provident. 
+        Doloremque similique dolore blanditiis cupiditate autem quo esse modi ab ullam?
+        
+    </p>
+
+</body>
+</html>
