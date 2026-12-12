@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <g fill="none" stroke="#9FB9D5" stroke-opacity=".15" stroke-width="1">
+    <path d="M0 24H24V0 M96 24H72V0 M0 72H24V96 M96 72H72V96 M48 24L72 48 48 72 24 48Z"/>
+    <path d="M48 36L60 48 48 60 36 48Z"/>
+  </g>
+  <circle cx="48" cy="48" r="2" fill="#9FB9D5" fill-opacity=".20"/>
+</svg>

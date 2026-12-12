@@ -1,0 +1,271 @@
+/* =========================================
+01. CONFIGURAÇÕES GLOBAIS
+========================================= */
+
+*,
+*::before,
+*::after {
+box-sizing: border-box;
+}
+
+body {
+    background-color: #F3F5F8;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #243244;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* =========================================
+02. CABECALHO   
+========================================= */
+
+.cabecalho,
+.rodape {
+    background-color: #182B43;
+    text-align: center;
+}
+
+.cabecalho {
+    background-image: url('../img/padrao.svg'); 
+    color: #FFFCF6;
+    padding: 2.5rem 1rem;;
+}
+
+.rotulo {
+    font-size: 0.75rem;
+    font-weight: 300;
+    letter-spacing: 0.15rem;
+}
+
+.cabecalho > h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.slogan {
+    font-size: 1.15rem;
+    margin: 0;
+}
+
+/* =========================================
+03. NAVEGACÃO  
+========================================= */
+
+.navegacao a {
+    color: #F7FAFF;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1rem;
+    padding: 0.5rem 0.75rem;
+    margin: 1.5rem 0.5rem 0;
+}
+
+.navegacao a:hover,
+.rodape a:hover {
+    background-color: #285A91;
+    border-radius: 8px;
+}
+
+.navegacao a:focus-visible,
+.rodape a:focus-visible {
+    outline: 3px solid #F7FAFF;
+    outline-offset: 4px;
+}
+
+/* =========================================
+04. CONTEUDO        
+========================================= */
+
+
+.conteudo {
+    width: 100%;
+    max-width: 800px;
+    padding: 2.5rem 1rem;
+    margin: 0 auto;
+}
+
+.sobretitulo {
+    color: #285A91;
+    font-weight: 600;
+    margin: 0;
+}
+
+
+#titulo-sobre + p {
+    margin: 0.5rem 0rem;
+}
+
+.link-destaque {
+    display: inline-block;
+    background-color: #285A91;
+    color: #F7FAFF;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 0.70rem;
+}
+
+.link-destaque {
+    margin-top: 0.5rem;
+}
+
+.link-destaque:hover {
+    background-color: #20456D;
+}
+
+.link-destaque:focus-visible {
+    outline: 3px solid #182B43;
+    outline-offset: 4px;
+}
+
+.secao > h2 {
+    margin: 0;
+}
+
+.secao + .secao {
+    margin-top: 2rem;
+}
+
+
+/* =========================================
+05. SEÇÃO PROJETOS         
+========================================= */
+
+
+#titulo-projetos::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 5px;
+    max-width: 80px;
+    background-color: #285A91;
+}
+
+.introducao {
+    margin: 0.5rem 0;
+}
+
+/* =========================================
+06. LISTA PROJETOS   
+========================================= */
+
+
+.lista-projetos {
+    margin: 0;
+    padding: 1rem 0;
+}
+
+.projeto {
+    background-color: #FFFFFF;
+    border: 1px solid #D5DFEA;
+    border-left: 5px solid #D5DFEA;
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.projeto + .projeto {
+    margin-top: 1rem;
+}
+
+.projeto.destaque {
+    border-left: 5px solid #285A91;
+}
+
+.selo {
+    display: inline-block;
+    background-color: #E8EFF8;
+    padding: 0.25rem;
+    margin-left: 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 900;
+    border-radius: 5px;
+}
+
+.categoria {
+    color: #285A91;
+    font-weight: 600;
+    margin: 0;
+}
+
+.projeto > h3 {
+    margin: 0;
+}
+
+.descricao {
+    margin: 0;
+}
+
+.tecnologias {
+    margin: 0;
+}
+
+.etiqueta {
+    background-color: #E8EFF8;
+    color: #285A91;
+    font-weight: 500;
+    display: inline-block;
+    padding: 0.30rem 0.90rem;
+    border-radius: 5px;
+    margin: 0.5rem 0;
+}
+
+/* =========================================
+07. SOBRE  
+========================================= */
+
+.lista-competencias {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.lista-competencias li {
+    display: inline-block;
+    background-color: #E8EFF8;
+    color: #285A91;
+    padding: 0.5rem;
+    margin: 0.5rem;
+    border-radius: 5px;
+}
+
+/* =========================================
+08. SEÇÃO CONTATO
+========================================= */
+
+#contato {
+    background-color: #E8EFF8;
+    padding: 1rem;
+    border-left: 5px solid #285A91;
+    border-radius: 8px;
+}
+
+
+#titulo-contato + p {
+    margin: 0;
+}
+
+.email span {
+    margin-top: 0.5rem;
+    font-weight: 600;
+}
+
+.rodape {
+    background-color: #182B43;
+    text-align: center;
+    color: #FFFFFF;
+    padding: 1rem;
+}
+
+.rodape a {
+    display: inline-block;
+    color: #F3F5F8;
+    text-decoration: none;
+    padding: 0.5rem 0.75rem;
+    margin: 1.5rem 0.5rem 0;
+}
